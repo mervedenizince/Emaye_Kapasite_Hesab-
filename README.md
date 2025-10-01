@@ -1,0 +1,1 @@
+# Emaye_Kapasite_Hesab-
